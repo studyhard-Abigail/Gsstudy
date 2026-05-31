@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小五常識科溫習站 - 第1課．香港經濟的足跡</title>
+    <style>
+        body {
+            font-family: "Microsoft JhengHei", "Heiti TC", sans-serif;
+            background-color: #f5f7fb;
+            color: #2c3e50;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 16px;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.06);
+        }
+        .header-title {
+            text-align: center;
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+        .header-title p {
+            margin: 5px 0 0 0;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        h2 {
+            color: #2980b9;
+            border-left: 6px solid #3498db;
+            padding-left: 12px;
+            margin-top: 40px;
+            font-size: 1.5rem;
+        }
+
+        .highlight-red {
+            color: #c0392b;
+            font-weight: bold;
+        }
+        .mark-yellow {
+            background-color: #fff59d;
+            padding: 2px 5px;
+            font-weight: bold;
+            border-radius: 3px;
+        }
+
+        .qa-card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 15px;
+            transition: 0.3s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+        }
+        .qa-card:hover {
+            border-color: #3498db;
+            box-shadow: 0 4px 12px rgba(52,152,219,0.1);
+        }
+        .question {
+            font-size: 1.15rem;
+            font-weight: bold;
+            color: #2c3e50;
+            display: flex;
+            align-items: center;
+        }
+        .question-num {
+            background: #3498db;
+            color: white;
+            border-radius: 50%;
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+        .btn-toggle {
+            background-color: #e1f5fe;
+            color: #0288d1;
+            border: none;
+            padding: 6px 15px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: 0.2s;
+        }
+        .btn-toggle:hover {
+            background-color: #0288d1;
+            color: white;
+        }
+        .answer {
+            display: none;
+            margin-top: 15px;
+            padding: 15px;
+            background-color: #f8fafc;
+            border-left: 4px solid #00ca71;
+            border-radius: 0 8px 8px 0;
+            font-size: 1.05rem;
+        }
+
+        .summary-box {
+            background-color: #fff9e6;
+            border: 2px dashed #f39c12;
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 20px;
+        }
+        .summary-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #d35400;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        .summary-section {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed #fdebd0;
+        }
+        .summary-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        .summary-subtitle {
+            font-weight: bold;
+            color: #b9770e;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        .example-badge {
+            background: #e8f8f5;
+            color: #117a65;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin: 3px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <div class="header-title">
+        <h1>📚 常識科電子溫習課件</h1>
+        <p>單元一：香港的經濟 ｜ 第1課．香港經濟的足跡 (P.2-3)</p>
+    </div>
+
+    <h2>🧠 課本核心問題自我測驗 (Q1 - Q5)</h2>
+    <p style="color: #666; font-size: 0.95rem;">💡 貼士：先在腦海想一想答案，再點擊按鈕檢查自己有沒有背熟關鍵字！</p>
+
+    <div class="qa-card">
+        <div class="question">
+            <span class="question-num">1</span> 早期的香港居民以甚麼為生？是否有證據？
+        </div>
+        <button class="btn-toggle" onclick="toggleAnswer('ans1')">顯示 / 隱藏答案</button>
+        <div id="ans1" class="answer">
+            早期居民主要依靠<span class="mark-yellow">耕種和捕魚</span>為生。<br>
+            <strong>🔎 歷史證據：</strong>
+            <ul>
+                <li>地名帶有<span class="highlight-red">「田」</span>字（例如：錦田、新田）。</li>
+                <li>興建在沿海的<span class="highlight-red">天后廟</span>。</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="qa-card">
+        <div class="question">
+            <span class="question-num">2</span> 香港是怎樣成為轉口港的？
+        </div>
+        <button class="btn-toggle" onclick="toggleAnswer('ans2')">顯示 / 隱藏答案</button>
+        <div id="ans2" class="answer">
+            香港憑著四大優勢發展成為世界重要的<span class="mark-yellow">轉口港</span>：
+            <ul>
+                <li>優越的<span class="highlight-red">地理位置</span></li>
+                <li>優良的<span class="highlight-red">天然港口</span></li>
+                <li>大量的<span class="highlight-red">勞工</span></li>
+                <li>實施<span class="highlight-red">自由港政策</span>（讓各國商船自由進出進行貿易）</li>
+            </ul>
+            <strong>運作模式：</strong>中國內地或外地的貨品會經香港轉運到其他地方。
+        </div>
+    </div>
+
+    <div class="qa-card">
+        <div class="question">
+            <span class="question-num">3</span> 香港怎樣由轉口港發展為工業城市？
+        </div>
+        <button class="btn-toggle" onclick="toggleAnswer('ans3')">顯示 / 隱藏答案</button>
+        <div id="ans3" class="answer">
+            <strong>🧱 起步契機（1945-1949 年）：</strong><br>
+            中國內地發生內戰，大量內地工業家和居民南遷香港，帶來了<span class="mark-yellow">資金、技術和勞動力</span>。<br><br>
+            <strong>⚡ 轉型導火線（1950-1953 年）：</strong><br>
+            <span class="highlight-red">韓戰爆發</span>，聯合國對中國實施禁運，間接令香港的轉口貿易受阻，迫使香港<span class="mark-yellow">轉為發展工業</span>。<br><br>
+            <strong>🚀 蓬勃時期（1960-1970 年代）：</strong><br>
+            當時香港發展蓬勃的五大主要工業包括：
+            <div>
+                <span class="example-badge">鐘錶業</span><span class="example-badge">電子業</span><span class="example-badge">塑膠業</span><span class="example-badge">紡織業</span><span class="example-badge">製衣業</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="qa-card">
+        <div class="question">
+            <span class="question-num">4</span> 香港怎樣發展為國際貿易和金融中心？
+        </div>
+        <button class="btn-toggle" onclick="toggleAnswer('ans4')">顯示 / 隱藏答案</button>
+        <div id="ans4" class="answer">
+            <strong>🚚 工廠北移（1980 年代）：</strong><br>
+            香港面對<span class="highlight-red">租金和工資上升</span>，加上出口受到限制，工業發展遇到困難。適逢中國內地<span class="mark-yellow">對外開放市場</span>，不少香港廠商把工廠遷移至內地。<br><br>
+            <strong>🏙️ 發展為金融中心的原因：</strong><br>
+            憑著優越的地理位置、高效率的運輸設施、先進的通訊設備、<span class="highlight-red">《基本法》</span>的保障、自由貿易政策、與中國內地的密切關係等有利因素，逐漸發展為<span class="mark-yellow">國際貿易和金融中心</span>。
+        </div>
+    </div>
+
+    <div class="qa-card">
+        <div class="question">
+            <span class="question-num">5</span> 香港近年有甚麼經濟發展方向？
+        </div>
+        <button class="btn-toggle" onclick="toggleAnswer('ans5')">顯示 / 隱藏答案</button>
+        <div id="ans5" class="answer">
+            香港近年積極推動<span class="mark-yellow">創新科技</span>和<span class="mark-yellow">創意行業</span>，成為經濟發展的新動力。<br>
+            <strong>🎯 常考新興行業例子：</strong><br>
+            <div>
+                <span class="example-badge">環保科技</span><span class="example-badge">電影、錄像及音樂製作</span><span class="example-badge">機械工程</span><span class="example-badge">電腦軟件及互動媒體</span>
+            </div>
+        </div>
+    </div>
+
+    <h2>📋 本課必背全精華總結</h2>
+    <div class="summary-box">
+        <div class="summary-title">📝 考試核心精華複習手冊</div>
+        
+        <div class="summary-section">
+            <div class="summary-subtitle">1. 從漁農業到轉口港</div>
+            <div>早期以<strong>耕種、捕魚</strong>為主 → 開埠後憑藉<strong>地理、港口、勞工、自由港政策</strong>成為重要<strong>轉口港</strong>。</div>
+        </div>
+
+        <div class="summary-section">
+            <div class="summary-subtitle">2. 發展工業</div>
+            <div>內地工業家帶來<strong>資金和技術</strong> → 韓戰禁運導致轉口受阻 → 60-70 年代<strong>鐘錶、電子、紡織、塑膠、製衣</strong>蓬勃 → 80 年代因<strong>租金工資上升、內地開放</strong>而工廠北移。</div>
+        </div>
+
+        <div class="summary-section">
+            <div class="summary-subtitle">3. 國際貿易和金融中心</div>
+            <div>1980 年代起，憑優越地理、高效運輸、先進通訊及<strong>《基本法》保障自由貿易與金融市場開放</strong>，成為金融中心。</div>
+        </div>
+
+        <div class="summary-section">
+            <div class="summary-subtitle">4. 近年新動力與精神</div>
+            <div>積極推動<strong>創新科技和創意行業</strong>。香港居民憑著<span class="highlight-red">拼搏的精神</span>和<span class="highlight-red">靈活的適應能力</span>，令香港經濟得以持續發展。</div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function toggleAnswer(id) {
+        var element = document.getElementById(id);
+        if (element.style.display === "block") {
+            element.style.display = "none";
+        } else {
+            element.style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>
